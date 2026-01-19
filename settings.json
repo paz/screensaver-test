@@ -1,0 +1,33 @@
+{
+  "playback": {
+    "randomize": true,
+    "defaultDurationSeconds": 15,
+    "muteInSaver": false,
+    "muteInPreview": true,
+    "loopVideos": true
+  },
+  "security": {
+    "localOnlyHtml": true,
+    "allowedDomains": []
+  },
+  "assets": [
+    {
+      "type": "Video",
+      "source": "C:/Media/Sample.mp4",
+      "durationSeconds": 0,
+      "fit": "Contain"
+    },
+    {
+      "type": "ImagesFolder",
+      "source": "C:/Media/Images",
+      "durationSeconds": 10,
+      "fit": "Cover"
+    },
+    {
+      "type": "Html",
+      "source": "file:///C:/Media/index.html",
+      "durationSeconds": 20,
+      "fit": "Contain"
+    }
+  ]
+}
